@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+
+.venv/
+.vscode/
+.ipynb_checkpoints/
+
+.env
+lastfm_session.txt
+
+*.csv
